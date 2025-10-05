@@ -1,0 +1,90 @@
+:root {
+    --purple-dark: #bfa0ff;
+    --purple-light: #8480e3;
+    --purple-gradient: linear-gradient(135deg, #bfa0ff, #8480e3);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffedf5;
+    margin: 0;
+    color: #ffe9e9;
+}
+
+.text-purple {
+    color: var(--purple-light);
+}
+
+.bg-dark-purple {
+    background-color: var(--purple-dark) !important;
+}
+
+.bg-purple-gradient {
+    background: var(--purple-gradient);
+}
+
+.responsive-boxes {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.box {
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    background-color: var(--purple-light);
+}
+
+.skill-card {
+    background-color: var(--purple-dark);
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+    background-color: var(--purple-light);
+}
+.project-card:hover { transform: translateY(-5px); }
+
+.project-card .btn-purple {
+    background-color: var(--purple-dark);
+    color: white;
+}
+.project-card .btn-purple:hover {
+    background-color: var(--purple-light);
+}
+
+.bg-light-purple {
+    background-color: #b991eb;
+    color: #fff;
+}
+
+.social-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.social-link:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: 20px;
+}
+
+@media (max-width: 992px) {
+    .responsive-boxes { flex-wrap: wrap; }
+    .box { flex: 0 0 48%; margin-bottom: 10px; }
+}
+@media (max-width: 576px) {
+    .responsive-boxes { flex-direction: column; }
+    .box { flex: 0 0 100%; margin-bottom: 10px; }
+}
